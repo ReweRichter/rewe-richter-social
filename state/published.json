@@ -856,36 +856,44 @@
     "am": "2026-11-21T11:34:26+00:00"
   },
   "2026-11-22-0800-carousel-vorschau-knaller": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18120671020797143",
     "link": "https://www.instagram.com/p/DgCUSl2DagB/",
     "am": "2026-11-22T07:53:01+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-22-0801-story-milka-weihnachtsmann": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17993704353073848",
     "link": "https://www.instagram.com/stories/rewerichter/4035877623246451349",
     "am": "2026-11-22T07:53:01+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-23T07:53:01+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-22-0802-story-hackfleisch": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18102881354430457",
     "link": "https://www.instagram.com/stories/rewerichter/4035877782890055474",
     "am": "2026-11-22T07:53:01+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-23T07:53:01+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-22-0803-story-b-cola-kasten": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18104704526455019",
     "link": "https://www.instagram.com/stories/rewerichter/4035877941602490825",
     "am": "2026-11-22T07:53:01+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-23T07:53:01+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-22-0804-story-prospekt-online": {
     "status": "veröffentlicht",
@@ -902,100 +910,124 @@
     "am": "2026-11-22T10:15:02+00:00"
   },
   "2026-11-23-0700-story-bananen": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18089954138687541",
     "link": "https://www.instagram.com/stories/rewerichter/4036577150953679560",
     "am": "2026-11-23T07:05:14+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T07:05:14+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-0701-story-kinder-bueno": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17999461146111057",
     "link": "https://www.instagram.com/stories/rewerichter/4036577313424223305",
     "am": "2026-11-23T07:05:14+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T07:05:14+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-0702-story-raclette": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17916266985481688",
     "link": "https://www.instagram.com/stories/rewerichter/4036577460368150274",
     "am": "2026-11-23T07:05:14+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T07:05:14+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-1000-carousel-frische": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18123526438996405",
     "link": "https://www.instagram.com/p/DgFHS4MlwvN/",
     "am": "2026-11-23T09:57:11+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-1700-story-bonus-intro": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18119945675469157",
     "link": "https://www.instagram.com/stories/rewerichter/4036859993509048429",
     "am": "2026-11-23T16:27:11+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T16:27:11+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-1701-story-b-lindt": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18124534121063069",
     "link": "https://www.instagram.com/stories/rewerichter/4036860069736285481",
     "am": "2026-11-23T16:27:11+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T16:27:11+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-1702-story-b-muesli": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18651814345048852",
     "link": "https://www.instagram.com/stories/rewerichter/4036860227014338001",
     "am": "2026-11-23T16:27:11+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T16:27:11+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-23-1703-story-b-fireball": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18261755485308000",
     "link": "https://www.instagram.com/stories/rewerichter/4036860395440800249",
     "am": "2026-11-23T16:27:11+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-24T16:27:11+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1000-carousel-bonus": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18152081479566263",
     "link": "https://www.instagram.com/p/DgHm3oBjVAV/",
     "am": "2026-11-24T09:12:52+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1200-story-hackfleisch": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18129533002913443",
     "link": "https://www.instagram.com/stories/rewerichter/4037428945100620451",
     "am": "2026-11-24T11:17:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-25T11:17:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1201-story-haehnchen": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18112876250235566",
     "link": "https://www.instagram.com/stories/rewerichter/4037429028281322522",
     "am": "2026-11-24T11:17:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-25T11:17:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1202-story-roastbeef": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18048814352674258",
     "link": "https://www.instagram.com/stories/rewerichter/4037429107385795292",
     "am": "2026-11-24T11:17:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-25T11:17:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1600-carousel-rezept-rosenkohlauflauf": {
     "status": "veröffentlicht",
@@ -1005,60 +1037,74 @@
     "am": "2026-11-24T15:43:59+00:00"
   },
   "2026-11-24-1700-story-theke-wurst": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18143775091620196",
     "link": "https://www.instagram.com/stories/rewerichter/4037594115357533125",
     "am": "2026-11-24T16:45:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-25T16:45:46+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1701-story-theke-leberwurst": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18125114104938021",
     "link": "https://www.instagram.com/stories/rewerichter/4037622944997778354",
     "am": "2026-11-24T17:43:02+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-25T17:43:02+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-24-1702-story-theke-kaese": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18445727443194638",
     "link": "https://www.instagram.com/stories/rewerichter/4037594334568582873",
     "am": "2026-11-24T16:45:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-25T16:45:46+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1000-carousel-plaetzchenzeit": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18028133753946898",
     "link": "https://www.instagram.com/p/DgKPPjLjSpY/",
     "am": "2026-11-25T09:42:32+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1200-story-b-gervais": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18228376879350225",
     "link": "https://www.instagram.com/stories/rewerichter/4038163776734400376",
     "am": "2026-11-25T11:37:33+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T11:37:33+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1201-story-b-finesse": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18098304470678816",
     "link": "https://www.instagram.com/stories/rewerichter/4038163941654429336",
     "am": "2026-11-25T11:37:33+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T11:37:33+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1202-story-b-bifi": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18131963428804539",
     "link": "https://www.instagram.com/stories/rewerichter/4038164009073704012",
     "am": "2026-11-25T11:37:33+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T11:37:33+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1300-reel-honig-nonnenmacher": {
     "status": "veröffentlicht",
@@ -1075,44 +1121,54 @@
     "am": "2026-11-25T12:43:58+00:00"
   },
   "2026-11-25-1700-story-ristorante": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17980860885148429",
     "link": "https://www.instagram.com/stories/rewerichter/4038323345765772810",
     "am": "2026-11-25T16:54:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T16:54:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1701-story-la-mia": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18122415343999881",
     "link": "https://www.instagram.com/stories/rewerichter/4038323426355174211",
     "am": "2026-11-25T16:54:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T16:54:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1702-story-b-erasco": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18353640688264539",
     "link": "https://www.instagram.com/stories/rewerichter/4038323599747707757",
     "am": "2026-11-25T16:54:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T16:54:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1703-story-b-iglo": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18135759067667740",
     "link": "https://www.instagram.com/stories/rewerichter/4038323682694239091",
     "am": "2026-11-25T16:54:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T16:54:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1704-story-b-fond": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18050909615822697",
     "link": "https://www.instagram.com/stories/rewerichter/4038323855768966988",
     "am": "2026-11-25T16:54:35+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-26T16:54:35+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-25-1800-story-prospekt-blaettern": {
     "status": "veröffentlicht",
@@ -1122,164 +1178,204 @@
     "am": "2026-11-25T17:40:06+00:00"
   },
   "2026-11-26-0700-story-we-intro": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18091100219709171",
     "link": "https://www.instagram.com/stories/rewerichter/4038737486863505560",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0701-story-we-schweinefilet": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18135844105891268",
     "link": "https://www.instagram.com/stories/rewerichter/4038737570212807692",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0702-story-we-clementinen": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18032653700871911",
     "link": "https://www.instagram.com/stories/rewerichter/4038737659476413441",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0703-story-we-leberwurst": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17875243965645724",
     "link": "https://www.instagram.com/stories/rewerichter/4038737750978966700",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0704-story-we-veltins": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18069459593628532",
     "link": "https://www.instagram.com/stories/rewerichter/4038737831685377423",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0705-story-we-salat": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18232928887342210",
     "link": "https://www.instagram.com/stories/rewerichter/4038737912459565795",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0706-story-we-romy": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18030019463920616",
     "link": "https://www.instagram.com/stories/rewerichter/4038737986716537490",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-0707-story-we-frosta": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18501347038108747",
     "link": "https://www.instagram.com/stories/rewerichter/4038738063505423424",
     "am": "2026-11-26T06:37:26+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T06:37:26+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-1000-carousel-we-stars": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18163437931508236",
     "link": "https://www.instagram.com/p/DgMww_tF7t3/",
     "am": "2026-11-26T09:14:33+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-1700-story-b-teekanne": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17992151931085049",
     "link": "https://www.instagram.com/stories/rewerichter/4039048200719299881",
     "am": "2026-11-26T16:54:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T16:54:46+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-1701-story-b-milchreis": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17979446994137958",
     "link": "https://www.instagram.com/stories/rewerichter/4039048347368894715",
     "am": "2026-11-26T16:54:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T16:54:46+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-1702-story-b-popp": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18100688942123319",
     "link": "https://www.instagram.com/stories/rewerichter/4039048500251321469",
     "am": "2026-11-26T16:54:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T16:54:46+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-1703-story-b-miree": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18121974851590519",
     "link": "https://www.instagram.com/stories/rewerichter/4039048648041758887",
     "am": "2026-11-26T16:54:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T16:54:46+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-26-1800-story-img-nikolausstiefel": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18134502686498888",
     "link": "https://www.instagram.com/stories/rewerichter/4039073476812348173",
     "am": "2026-11-26T17:44:59+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-27T17:44:59+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-0700-story-bonus-blackfriday": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18148148353580332",
     "link": "https://www.instagram.com/stories/rewerichter/4039455969980790744",
     "am": "2026-11-27T06:24:55+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T06:24:55+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1000-carousel-wochenende": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18135915973762433",
     "link": "https://www.instagram.com/p/DgPZ7LsDNVh/",
     "am": "2026-11-27T09:53:46+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1200-story-b-cola-kasten": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18145295005625461",
     "link": "https://www.instagram.com/stories/rewerichter/4039613021047374144",
     "am": "2026-11-27T11:36:58+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T11:36:58+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1201-story-b-monster": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18117772637115842",
     "link": "https://www.instagram.com/stories/rewerichter/4039613088719001232",
     "am": "2026-11-27T11:36:58+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T11:36:58+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1202-story-pepsi": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17917476636585629",
     "link": "https://www.instagram.com/stories/rewerichter/4039613157663889233",
     "am": "2026-11-27T11:36:58+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T11:36:58+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1203-story-b-truefruits": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18150974053600563",
     "link": "https://www.instagram.com/stories/rewerichter/4039613235561257465",
     "am": "2026-11-27T11:36:58+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T11:36:58+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1600-carousel-rezept-vanille-zimtsterne": {
     "status": "veröffentlicht",
@@ -1289,84 +1385,104 @@
     "am": "2026-11-27T15:47:51+00:00"
   },
   "2026-11-27-1700-story-we-schweinefilet": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18131172286637900",
     "link": "https://www.instagram.com/stories/rewerichter/4039773049859329109",
     "am": "2026-11-27T16:54:55+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T16:54:55+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1701-story-raclette": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18455252542122315",
     "link": "https://www.instagram.com/stories/rewerichter/4039773131715452422",
     "am": "2026-11-27T16:54:55+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T16:54:55+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1702-story-bergader": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18353444266268060",
     "link": "https://www.instagram.com/stories/rewerichter/4039773217539207483",
     "am": "2026-11-27T16:54:55+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T16:54:55+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1703-story-b-rotkaeppchen": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18109719563358640",
     "link": "https://www.instagram.com/stories/rewerichter/4039773301845071325",
     "am": "2026-11-27T16:54:55+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T16:54:55+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1704-story-absolut": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18649961743058595",
     "link": "https://www.instagram.com/stories/rewerichter/4039773378197648317",
     "am": "2026-11-27T16:54:55+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T16:54:55+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1800-story-kinder-bueno": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17964509613256898",
     "link": "https://www.instagram.com/stories/rewerichter/4039798203670688927",
     "am": "2026-11-27T17:44:54+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T17:44:54+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1801-story-snickers-twix": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18133603657690469",
     "link": "https://www.instagram.com/stories/rewerichter/4039798282641164861",
     "am": "2026-11-27T17:44:54+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T17:44:54+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1802-story-sheba": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17916974211584998",
     "link": "https://www.instagram.com/stories/rewerichter/4039798369531163803",
     "am": "2026-11-27T17:44:54+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T17:44:54+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-27-1803-story-b-almighurt": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18100599716402565",
     "link": "https://www.instagram.com/stories/rewerichter/4039798439281999277",
     "am": "2026-11-27T17:44:54+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "abgelaufen_am": "2026-11-28T17:44:54+00:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-28-1000-carousel-letzte-chance": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18083636219741856",
     "link": "https://www.instagram.com/p/DgR8STKGyBz/",
     "am": "2026-11-28T09:32:30+00:00",
-    "angebot_bis": "2026-11-28"
+    "angebot_bis": "2026-11-28",
+    "geloescht_am": "2026-11-28T22:26:31+01:00",
+    "dateien_entfernt": "2026-11-28"
   },
   "2026-11-28-1200-story-advent": {
     "status": "veröffentlicht",
