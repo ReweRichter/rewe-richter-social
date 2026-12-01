@@ -1529,5 +1529,44 @@
     "media_id": "17981869581131234",
     "link": "https://www.instagram.com/stories/rewerichter/4042542890542964483",
     "am": "2026-12-01T12:37:35+00:00"
+  },
+  "2026-12-01-1600-carousel-rezept-kaese-lauch-suppe": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "18140387935564511",
+    "link": "https://www.instagram.com/p/DgabvgUnLEe/",
+    "am": "2026-12-01T16:41:45+00:00"
+  },
+  "2026-12-01-1700-story-bonus-intro": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17895811782618255",
+    "link": "https://www.instagram.com/stories/rewerichter/4042665711750711648",
+    "am": "2026-12-01T16:41:45+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1701-story-bonus-advent": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18486573391114909",
+    "link": "https://www.instagram.com/stories/rewerichter/4042665781166895982",
+    "am": "2026-12-01T16:41:45+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1702-story-b-paprika": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18122548526601978",
+    "link": "https://www.instagram.com/stories/rewerichter/4042665851219829044",
+    "am": "2026-12-01T16:41:45+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1703-story-b-nescafe": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17887255050525248",
+    "link": "https://www.instagram.com/stories/rewerichter/4042665922347343940",
+    "am": "2026-12-01T16:41:45+00:00",
+    "angebot_bis": "2026-12-05"
   }
 }
