@@ -1498,5 +1498,36 @@
     "link": "https://www.instagram.com/p/DgZw439EsOH/",
     "am": "2026-12-01T10:24:57+00:00",
     "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1200-story-lindt-weihnachtsmann": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17957014632320298",
+    "link": "https://www.instagram.com/stories/rewerichter/4042542641677533808",
+    "am": "2026-12-01T12:37:35+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1201-story-rouladen": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18120095306043574",
+    "link": "https://www.instagram.com/stories/rewerichter/4042542730169012349",
+    "am": "2026-12-01T12:37:35+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1202-story-barilla": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18196235317416721",
+    "link": "https://www.instagram.com/stories/rewerichter/4042542820002720242",
+    "am": "2026-12-01T12:37:35+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-01-1203-story-prospekt-online": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17981869581131234",
+    "link": "https://www.instagram.com/stories/rewerichter/4042542890542964483",
+    "am": "2026-12-01T12:37:35+00:00"
   }
 }
