@@ -1576,5 +1576,29 @@
     "link": "https://www.instagram.com/p/DgcNRpJjW5D/",
     "am": "2026-12-02T09:11:38+00:00",
     "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1200-story-b-babybel": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18433787590148133",
+    "link": "https://www.instagram.com/stories/rewerichter/4043229422106957718",
+    "am": "2026-12-02T11:22:07+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1201-story-b-herta": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17965770866996897",
+    "link": "https://www.instagram.com/stories/rewerichter/4043229488695035777",
+    "am": "2026-12-02T11:22:07+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1202-story-b-lachs": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17973845649198930",
+    "link": "https://www.instagram.com/stories/rewerichter/4043229554755368876",
+    "am": "2026-12-02T11:22:07+00:00",
+    "angebot_bis": "2026-12-05"
   }
 }
