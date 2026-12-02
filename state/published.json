@@ -1600,5 +1600,51 @@
     "link": "https://www.instagram.com/stories/rewerichter/4043229554755368876",
     "am": "2026-12-02T11:22:07+00:00",
     "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1700-reel-nikolaus": {
+    "status": "veröffentlicht",
+    "typ": "reel",
+    "media_id": "17983462410153590",
+    "link": "https://www.instagram.com/reel/DgdGpsIMSI9/",
+    "am": "2026-12-02T17:35:17+00:00"
+  },
+  "2026-12-02-1700-story-img-frischetheke": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17993672031091256",
+    "link": "https://www.instagram.com/stories/rewerichter/4043417653737336922",
+    "am": "2026-12-02T17:35:17+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1701-story-rouladen": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18012977112005224",
+    "link": "https://www.instagram.com/stories/rewerichter/4043417812055521892",
+    "am": "2026-12-02T17:35:17+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1702-story-heimatschwein": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17901078297412363",
+    "link": "https://www.instagram.com/stories/rewerichter/4043417986035250290",
+    "am": "2026-12-02T17:35:17+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1703-story-pute": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18133824961858604",
+    "link": "https://www.instagram.com/stories/rewerichter/4043418159872359766",
+    "am": "2026-12-02T17:35:17+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-02-1704-story-nikolaus": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18115551380236795",
+    "link": "https://www.instagram.com/stories/rewerichter/4043418386477507242",
+    "am": "2026-12-02T17:35:17+00:00"
   }
 }
