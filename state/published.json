@@ -1654,5 +1654,29 @@
     "link": "https://www.instagram.com/p/DgezGmQHHD6/",
     "am": "2026-12-03T09:20:45+00:00",
     "angebot_bis": "2026-12-05"
+  },
+  "2026-12-03-1200-story-theke-wurst": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18118997486023546",
+    "link": "https://www.instagram.com/stories/rewerichter/4043967934074301530",
+    "am": "2026-12-03T11:49:23+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-03-1201-story-theke-schinken": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18158931898599477",
+    "link": "https://www.instagram.com/stories/rewerichter/4043968093315266550",
+    "am": "2026-12-03T11:49:23+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-03-1202-story-theke-kaese": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18111989669254415",
+    "link": "https://www.instagram.com/stories/rewerichter/4043968246315083372",
+    "am": "2026-12-03T11:49:23+00:00",
+    "angebot_bis": "2026-12-05"
   }
 }
