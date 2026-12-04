@@ -1765,5 +1765,37 @@
     "media_id": "17895849750448505",
     "link": "https://www.instagram.com/p/DgiAYKeGK7b/",
     "am": "2026-12-04T15:16:09+00:00"
+  },
+  "2026-12-04-1700-story-veltins": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17989736784086229",
+    "link": "https://www.instagram.com/stories/rewerichter/4044833167088976195",
+    "am": "2026-12-04T16:28:28+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1701-story-b-oberdorfer": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18161121004517193",
+    "link": "https://www.instagram.com/stories/rewerichter/4044833335767104480",
+    "am": "2026-12-04T16:28:28+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1702-story-freixenet": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18129970451484600",
+    "link": "https://www.instagram.com/stories/rewerichter/4044833499244322553",
+    "am": "2026-12-04T16:28:28+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1703-story-b-jimbeam": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18110227547634877",
+    "link": "https://www.instagram.com/stories/rewerichter/4044833648100168994",
+    "am": "2026-12-04T16:28:28+00:00",
+    "angebot_bis": "2026-12-05"
   }
 }
