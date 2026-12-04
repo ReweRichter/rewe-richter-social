@@ -1726,5 +1726,37 @@
     "link": "https://www.instagram.com/p/DghabHMmtmO/",
     "am": "2026-12-04T09:42:31+00:00",
     "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1200-story-coca-cola": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17987716005067772",
+    "link": "https://www.instagram.com/stories/rewerichter/4044687706763890008",
+    "am": "2026-12-04T11:39:28+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1201-story-b-granini": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18115494728270495",
+    "link": "https://www.instagram.com/stories/rewerichter/4044687859520439160",
+    "am": "2026-12-04T11:39:28+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1202-story-b-hella": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17977320558187809",
+    "link": "https://www.instagram.com/stories/rewerichter/4044688000977544016",
+    "am": "2026-12-04T11:39:28+00:00",
+    "angebot_bis": "2026-12-05"
+  },
+  "2026-12-04-1203-story-b-powerade": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18407977003205672",
+    "link": "https://www.instagram.com/stories/rewerichter/4044688160730221338",
+    "am": "2026-12-04T11:39:28+00:00",
+    "angebot_bis": "2026-12-05"
   }
 }
