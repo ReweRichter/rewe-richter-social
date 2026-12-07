@@ -1939,5 +1939,37 @@
     "media_id": "18151548895578021",
     "link": "https://www.instagram.com/stories/rewerichter/4046104654887165223",
     "am": "2026-12-06T10:34:40+00:00"
+  },
+  "2026-12-07-1040-story-hackfleisch": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18097645853277174",
+    "link": "https://www.instagram.com/stories/rewerichter/4046809683902014201",
+    "am": "2026-12-07T09:55:27+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-07-1041-story-koenig-pilsener": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17979927996171862",
+    "link": "https://www.instagram.com/stories/rewerichter/4046809837673611625",
+    "am": "2026-12-07T09:55:27+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-07-1042-story-haribo": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17956813533344382",
+    "link": "https://www.instagram.com/stories/rewerichter/4046809973199993493",
+    "am": "2026-12-07T09:55:27+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-07-1043-story-img-reduziert": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18187248529426513",
+    "link": "https://www.instagram.com/stories/rewerichter/4046810112266222653",
+    "am": "2026-12-07T09:55:27+00:00",
+    "angebot_bis": "2026-12-12"
   }
 }
