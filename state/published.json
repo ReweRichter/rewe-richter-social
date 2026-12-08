@@ -2019,5 +2019,29 @@
     "link": "https://www.instagram.com/p/DgrqhCCnCJb/",
     "am": "2026-12-08T09:15:59+00:00",
     "angebot_bis": "2026-12-12"
+  },
+  "2026-12-08-1200-story-b-heineken": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18120480389608506",
+    "link": "https://www.instagram.com/stories/rewerichter/4047581156757655591",
+    "am": "2026-12-08T11:28:14+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-08-1201-story-b-monster": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18124575875050940",
+    "link": "https://www.instagram.com/stories/rewerichter/4047581228798242718",
+    "am": "2026-12-08T11:28:14+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-08-1202-story-b-sanpellegrino": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18115303223613391",
+    "link": "https://www.instagram.com/stories/rewerichter/4047581303206085527",
+    "am": "2026-12-08T11:28:14+00:00",
+    "angebot_bis": "2026-12-12"
   }
 }
