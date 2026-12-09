@@ -2082,5 +2082,29 @@
     "link": "https://www.instagram.com/p/DguXcCVF7mG/",
     "am": "2026-12-09T10:27:12+00:00",
     "angebot_bis": "2026-12-12"
+  },
+  "2026-12-09-1200-story-b-wagner": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18116507105626139",
+    "link": "https://www.instagram.com/stories/rewerichter/4048322732127398786",
+    "am": "2026-12-09T12:01:36+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-09-1201-story-b-mccain": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17882458353634043",
+    "link": "https://www.instagram.com/stories/rewerichter/4048322811416489795",
+    "am": "2026-12-09T12:01:36+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-09-1202-story-b-maultaschen": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18138694054781912",
+    "link": "https://www.instagram.com/stories/rewerichter/4048323020527762258",
+    "am": "2026-12-09T12:01:36+00:00",
+    "angebot_bis": "2026-12-12"
   }
 }
