@@ -2202,5 +2202,37 @@
     "link": "https://www.instagram.com/stories/rewerichter/4049170450659837172",
     "am": "2026-12-10T16:05:28+00:00",
     "angebot_bis": "2026-12-12"
+  },
+  "2026-12-11-1000-carousel-wochenende": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "17943128865123807",
+    "link": "https://www.instagram.com/p/DgzmE4ioNap/",
+    "am": "2026-12-11T11:11:05+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-11-1200-story-koenig-pilsener": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17921544747517688",
+    "link": "https://www.instagram.com/stories/rewerichter/4049748129902270391",
+    "am": "2026-12-11T11:11:05+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-11-1201-story-mionetto": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18119516375139488",
+    "link": "https://www.instagram.com/stories/rewerichter/4049748196893660337",
+    "am": "2026-12-11T11:11:05+00:00",
+    "angebot_bis": "2026-12-12"
+  },
+  "2026-12-11-1202-story-b-schongauer": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18150255229601387",
+    "link": "https://www.instagram.com/stories/rewerichter/4049748357861887755",
+    "am": "2026-12-11T11:11:05+00:00",
+    "angebot_bis": "2026-12-12"
   }
 }
