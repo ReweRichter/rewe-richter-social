@@ -2264,5 +2264,15 @@
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
     "am": "2026-12-12T04:09:45+00:00"
+  },
+  "2026-12-12-1000-carousel-letzte-chance": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-12T19:33:10+00:00"
+  },
+  "2026-12-12-1200-story-adventswochenende": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-12T19:33:10+00:00"
   }
 }
