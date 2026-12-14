@@ -2377,5 +2377,42 @@
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
     "am": "2026-12-13T23:44:23+00:00"
+  },
+  "2026-12-14-0700-story-rindergehacktes": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18173957686465135",
+    "link": "https://www.instagram.com/stories/rewerichter/4051915706488262991",
+    "am": "2026-12-14T11:00:11+00:00",
+    "angebot_bis": "2026-12-19"
+  },
+  "2026-12-14-0701-story-meggle": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18111334367345818",
+    "link": "https://www.instagram.com/stories/rewerichter/4051915882363840896",
+    "am": "2026-12-14T11:00:11+00:00",
+    "angebot_bis": "2026-12-19"
+  },
+  "2026-12-14-0702-story-philadelphia": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18137770228773870",
+    "link": "https://www.instagram.com/stories/rewerichter/4051916030179492633",
+    "am": "2026-12-14T11:00:11+00:00",
+    "angebot_bis": "2026-12-19"
+  },
+  "2026-12-14-0703-story-prospekt-online": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17920168221472054",
+    "link": "https://www.instagram.com/stories/rewerichter/4051916200124318159",
+    "am": "2026-12-14T11:00:11+00:00"
+  },
+  "2026-12-14-1000-carousel-frische": {
+    "status": "fehler",
+    "versuche": 1,
+    "fehler": "HTTP 400 bei 17841477985512833/media: OAuthException 9004/2207052: Only photo or video can be accepted as media type.",
+    "am": "2026-12-14T11:00:11+00:00"
   }
 }
