@@ -2410,9 +2410,33 @@
     "am": "2026-12-14T11:00:11+00:00"
   },
   "2026-12-14-1000-carousel-frische": {
-    "status": "fehler",
-    "versuche": 1,
-    "fehler": "HTTP 400 bei 17841477985512833/media: OAuthException 9004/2207052: Only photo or video can be accepted as media type.",
-    "am": "2026-12-14T11:00:11+00:00"
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-15T08:23:36+00:00"
+  },
+  "2026-12-14-1700-story-bonus-intro": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-15T08:23:36+00:00"
+  },
+  "2026-12-14-1701-story-bonus-advent": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-15T08:23:36+00:00"
+  },
+  "2026-12-14-1702-story-bonus-geschenkkarten": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-15T08:23:36+00:00"
+  },
+  "2026-12-14-1703-story-b-jacobs": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-15T08:23:36+00:00"
+  },
+  "2026-12-14-1704-story-b-nescafe": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-15T08:23:36+00:00"
   }
 }
