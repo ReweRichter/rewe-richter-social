@@ -2478,5 +2478,37 @@
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
     "am": "2026-12-16T03:50:14+00:00"
+  },
+  "2026-12-16-1000-carousel-festtagsplatte": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "18122934295994913",
+    "link": "https://www.instagram.com/p/DhA4D67DrRC/",
+    "am": "2026-12-16T14:58:37+00:00",
+    "angebot_bis": "2026-12-19"
+  },
+  "2026-12-16-1200-story-b-redbull": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18160049551490234",
+    "link": "https://www.instagram.com/stories/rewerichter/4053486380457529219",
+    "am": "2026-12-16T14:58:37+00:00",
+    "angebot_bis": "2026-12-19"
+  },
+  "2026-12-16-1201-story-b-pepsi": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18115889720634249",
+    "link": "https://www.instagram.com/stories/rewerichter/4053486537299362345",
+    "am": "2026-12-16T14:58:37+00:00",
+    "angebot_bis": "2026-12-19"
+  },
+  "2026-12-16-1202-story-coca-cola": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18134236559482066",
+    "link": "https://www.instagram.com/stories/rewerichter/4053486685559638781",
+    "am": "2026-12-16T14:58:37+00:00",
+    "angebot_bis": "2026-12-19"
   }
 }
