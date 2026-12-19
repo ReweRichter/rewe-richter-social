@@ -2361,46 +2361,56 @@
   "2026-12-13-1200-carousel-vorschau-knaller": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-13T23:44:23+00:00"
+    "am": "2026-12-13T23:44:23+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-13-1201-story-krombacher": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-13T23:44:23+00:00"
+    "am": "2026-12-13T23:44:23+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-13-1202-story-rinderrouladen": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-13T23:44:23+00:00"
+    "am": "2026-12-13T23:44:23+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-13-1203-story-coca-cola": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-13T23:44:23+00:00"
+    "am": "2026-12-13T23:44:23+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-0700-story-rindergehacktes": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18173957686465135",
     "link": "https://www.instagram.com/stories/rewerichter/4051915706488262991",
     "am": "2026-12-14T11:00:11+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-15T11:00:11+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-0701-story-meggle": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18111334367345818",
     "link": "https://www.instagram.com/stories/rewerichter/4051915882363840896",
     "am": "2026-12-14T11:00:11+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-15T11:00:11+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-0702-story-philadelphia": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18137770228773870",
     "link": "https://www.instagram.com/stories/rewerichter/4051916030179492633",
     "am": "2026-12-14T11:00:11+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-15T11:00:11+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-0703-story-prospekt-online": {
     "status": "veröffentlicht",
@@ -2412,52 +2422,62 @@
   "2026-12-14-1000-carousel-frische": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-15T08:23:36+00:00"
+    "am": "2026-12-15T08:23:36+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-1700-story-bonus-intro": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-15T08:23:36+00:00"
+    "am": "2026-12-15T08:23:36+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-1701-story-bonus-advent": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-15T08:23:36+00:00"
+    "am": "2026-12-15T08:23:36+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-1702-story-bonus-geschenkkarten": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-15T08:23:36+00:00"
+    "am": "2026-12-15T08:23:36+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-1703-story-b-jacobs": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-15T08:23:36+00:00"
+    "am": "2026-12-15T08:23:36+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-14-1704-story-b-nescafe": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-15T08:23:36+00:00"
+    "am": "2026-12-15T08:23:36+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1000-carousel-festtagsbraten": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1200-story-b-thomy": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1201-story-b-iglo": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1202-story-b-creme-fraiche": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1600-carousel-rezept-rahmgulasch-kuerbis": {
     "status": "übersprungen",
@@ -2467,173 +2487,214 @@
   "2026-12-15-1700-story-theke-wurst": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1701-story-theke-kaese": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-15-1702-story-theke-kaese-2": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T03:50:14+00:00"
+    "am": "2026-12-16T03:50:14+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1000-carousel-festtagsplatte": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18122934295994913",
     "link": "https://www.instagram.com/p/DhA4D67DrRC/",
     "am": "2026-12-16T14:58:37+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "geloescht_am": "2026-12-19T22:32:42+01:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1200-story-b-redbull": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18160049551490234",
     "link": "https://www.instagram.com/stories/rewerichter/4053486380457529219",
     "am": "2026-12-16T14:58:37+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-17T14:58:37+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1201-story-b-pepsi": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18115889720634249",
     "link": "https://www.instagram.com/stories/rewerichter/4053486537299362345",
     "am": "2026-12-16T14:58:37+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-17T14:58:37+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1202-story-coca-cola": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18134236559482066",
     "link": "https://www.instagram.com/stories/rewerichter/4053486685559638781",
     "am": "2026-12-16T14:58:37+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-17T14:58:37+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1700-story-ristorante": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T22:30:12+00:00"
+    "am": "2026-12-16T22:30:12+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1701-story-funny-frisch": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T22:30:12+00:00"
+    "am": "2026-12-16T22:30:12+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-16-1702-story-b-moevenpick": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-16T22:30:12+00:00"
+    "am": "2026-12-16T22:30:12+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1000-carousel-naschen": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18162889237450382",
     "link": "https://www.instagram.com/p/DhC0CXAHkhY/",
     "am": "2026-12-17T09:03:13+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "geloescht_am": "2026-12-19T22:32:42+01:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1200-story-b-meica": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18479269996138551",
     "link": "https://www.instagram.com/stories/rewerichter/4054234031974099270",
     "am": "2026-12-17T15:46:18+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T15:46:18+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1201-story-b-erasco": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18199012906421125",
     "link": "https://www.instagram.com/stories/rewerichter/4054234193521902001",
     "am": "2026-12-17T15:46:18+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T15:46:18+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1202-story-b-vitakraft": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17880558750584206",
     "link": "https://www.instagram.com/stories/rewerichter/4054234363256996340",
     "am": "2026-12-17T15:46:18+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T15:46:18+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1700-story-persil": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17999559654114493",
     "link": "https://www.instagram.com/stories/rewerichter/4054366724794821632",
     "am": "2026-12-17T20:09:56+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T20:09:56+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1701-story-vernel": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18051886880827880",
     "link": "https://www.instagram.com/stories/rewerichter/4054366884664962046",
     "am": "2026-12-17T20:09:56+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T20:09:56+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1702-story-b-lenor": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17917839900604231",
     "link": "https://www.instagram.com/stories/rewerichter/4054367039250190425",
     "am": "2026-12-17T20:09:56+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T20:09:56+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1900-story-kartenwelt-geschenke": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18460422856192374",
     "link": "https://www.instagram.com/stories/rewerichter/4054367197232827372",
     "am": "2026-12-17T20:09:56+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T20:09:56+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1901-story-kartenwelt-smart": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18174619252478545",
     "link": "https://www.instagram.com/stories/rewerichter/4054367361892829316",
     "am": "2026-12-17T20:09:56+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T20:09:56+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-17-1902-story-bonus-geschenkkarten": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18118011926225357",
     "link": "https://www.instagram.com/stories/rewerichter/4054367567204022195",
     "am": "2026-12-17T20:09:56+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-18T20:09:56+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1000-carousel-getraenke": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-18T15:30:16+00:00"
+    "am": "2026-12-18T15:30:16+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1200-story-krombacher": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "18514280776099057",
     "link": "https://www.instagram.com/stories/rewerichter/4054950748962209287",
     "am": "2026-12-18T15:30:16+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-19T15:30:16+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1201-story-b-rotkaeppchen": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17877671934641207",
     "link": "https://www.instagram.com/stories/rewerichter/4054950934258134345",
     "am": "2026-12-18T15:30:16+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-19T15:30:16+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1202-story-b-mederano": {
-    "status": "veröffentlicht",
+    "status": "abgelaufen",
     "typ": "story",
     "media_id": "17913183159330754",
     "link": "https://www.instagram.com/stories/rewerichter/4054951015728298298",
     "am": "2026-12-18T15:30:16+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "abgelaufen_am": "2026-12-19T15:30:16+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1600-carousel-rezept-schichtdessert-lebkuchencreme": {
     "status": "veröffentlicht",
@@ -2645,25 +2706,30 @@
   "2026-12-18-1700-story-b-duplo": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-18T23:21:21+00:00"
+    "am": "2026-12-18T23:21:21+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1701-story-b-ritter-sport": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-18T23:21:21+00:00"
+    "am": "2026-12-18T23:21:21+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-18-1702-story-b-lindt": {
     "status": "übersprungen",
     "grund": "zu spät (Ausfall?)",
-    "am": "2026-12-18T23:21:21+00:00"
+    "am": "2026-12-18T23:21:21+00:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-19-1000-carousel-letzte-chance": {
-    "status": "veröffentlicht",
+    "status": "gelöscht",
     "typ": "carousel",
     "media_id": "18091443104706050",
     "link": "https://www.instagram.com/p/DhIhSSpDddX/",
     "am": "2026-12-19T14:13:25+00:00",
-    "angebot_bis": "2026-12-19"
+    "angebot_bis": "2026-12-19",
+    "geloescht_am": "2026-12-19T22:32:42+01:00",
+    "dateien_entfernt": "2026-12-19"
   },
   "2026-12-19-1200-story-adventswochenende": {
     "status": "veröffentlicht",
