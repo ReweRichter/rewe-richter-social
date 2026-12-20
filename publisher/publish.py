@@ -17,7 +17,7 @@ Ein Eintrag ist ein Ordner queue/<id>/ mit item.json und der Mediendatei:
     "caption": "Text mit #Hashtags",        # nicht bei story
     "cover": "cover.jpg",                   # optional, nur reel
     "location_id": "…",                     # optional; sonst IG_LOCATION_ID (nur post/reel)
-    "angebot_bis": "2026-11-15"             # nur Angebote: Samstag 22 Uhr der Angebotswoche auf Instagram und in queue/ gelöscht
+    "angebot_bis": "2026-11-15"             # nur Angebote: 22 Uhr am letzten Angebotstag (normal Samstag) auf Instagram und in queue/ gelöscht
   }
 
 Instagram holt die Datei selbst über GitHub Pages ab (MEDIA_BASE_URL).
@@ -73,8 +73,8 @@ try:
     BERLIN = ZoneInfo("Europe/Berlin")
 except Exception:  # ZoneInfoNotFoundError
     BERLIN = _MitteleuropaeischeZeit()
-AUFRAEUMEN_UHR = 22    # Samstag ab 22 Uhr: Angebote der Woche löschen, der Sonntag bleibt frei von alter Werbung
-STORY_SCHLUSS_UHR = 20  # letzte Angebots-Story spätestens Freitag 20 Uhr (nach 24 h vor dem Aufräumen weg)
+AUFRAEUMEN_UHR = 22    # am letzten Angebotstag (normal Samstag) ab 22 Uhr: Angebote der Woche löschen
+STORY_SCHLUSS_UHR = 20  # letzte Angebots-Story spätestens am Vortag 20 Uhr (normal Freitag; nach 24 h vor dem Aufräumen weg)
 STORY_LEBENSDAUER = dt.timedelta(hours=24)
 
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
@@ -90,21 +90,21 @@ class ApiError(RuntimeError):
         self.code = code
 
 
-def samstag_der_woche(angebot_bis):
-    """Samstag der Angebotswoche: das Ende selbst, bei Sonntag der Vortag, sonst der folgende Samstag."""
+def schlusstag(angebot_bis):
+    """Letzter Angebotstag: angebot_bis selbst (normal Samstag; kürzere Wochen, z. B. Heiligabend,
+    enden früher), bei Sonntag der Samstag davor (Markt sonntags zu)."""
     d = dt.date.fromisoformat(angebot_bis)
-    return d - dt.timedelta(days=1) if d.weekday() == 6 else d + dt.timedelta(days=5 - d.weekday())
+    return d - dt.timedelta(days=1) if d.weekday() == 6 else d
 
 
 def aufraeum_zeit(angebot_bis):
-    """Samstag 22 Uhr der Angebotswoche (Berliner Zeit): ab dann wird das Angebot gelöscht."""
-    return dt.datetime.combine(samstag_der_woche(angebot_bis), dt.time(AUFRAEUMEN_UHR), BERLIN)
+    """22 Uhr am letzten Angebotstag (Berliner Zeit, normal Samstag): ab dann wird das Angebot gelöscht."""
+    return dt.datetime.combine(schlusstag(angebot_bis), dt.time(AUFRAEUMEN_UHR), BERLIN)
 
 
 def story_schluss(angebot_bis):
-    """Freitag 20 Uhr der Angebotswoche: spätester Zeitpunkt für eine Angebots-Story."""
-    sa = samstag_der_woche(angebot_bis)
-    return dt.datetime.combine(sa - dt.timedelta(days=1), dt.time(STORY_SCHLUSS_UHR), BERLIN)
+    """20 Uhr am Vortag des letzten Angebotstags (normal Freitag): spätester Zeitpunkt für eine Angebots-Story."""
+    return dt.datetime.combine(schlusstag(angebot_bis) - dt.timedelta(days=1), dt.time(STORY_SCHLUSS_UHR), BERLIN)
 
 
 def zu_spaet_fuer_angebot(item):
@@ -114,9 +114,9 @@ def zu_spaet_fuer_angebot(item):
         return None
     zeit = dt.datetime.fromisoformat(item["zeit"])
     if item["typ"] == "story" and zeit > story_schluss(bis):
-        return "Angebots-Story nach Freitag 20 Uhr (wäre am Samstagabend noch sichtbar)"
+        return "Angebots-Story nach 20 Uhr am Vortag des letzten Angebotstags (wäre beim Aufräumen noch sichtbar)"
     if zeit >= aufraeum_zeit(bis):
-        return "Angebot nach dem Aufräumen am Samstag 22 Uhr"
+        return "Angebot nach dem Aufräumen (22 Uhr am letzten Angebotstag)"
     return None
 
 
@@ -261,10 +261,10 @@ def noch_vorhanden(media_id):
 
 
 def aufraeumen(erzwingen=False):
-    """Regel des Inhabers: Angebots-Beiträge, -Reels und -Storys werden am Samstag ab 22 Uhr
-    am Ende der Angebotswoche gelöscht, damit am Sonntag keine abgelaufenen Preise zu sehen sind.
+    """Regel des Inhabers: Angebots-Beiträge, -Reels und -Storys werden um 22 Uhr am letzten
+    Angebotstag gelöscht, damit am Sonntag keine abgelaufenen Preise zu sehen sind.
     Gelöscht wird NUR, was dieses System selbst veröffentlicht hat und ein angebot_bis trägt,
-    sobald der Samstag 22 Uhr dieser Angebotswoche erreicht ist (holt verpasste Läufe nach).
+    sobald 22 Uhr am letzten Angebotstag (normal Samstag, z. B. Heiligabend früher) erreicht ist (holt verpasste Läufe nach).
     erzwingen (Modus aufraeumen): zusätzlich alles mit angebot_bis heute oder früher, sofort.
     Storys verschwinden nach 24 h von selbst; sie werden nur noch als abgelaufen vermerkt.
     Alles andere bleibt unangetastet."""
@@ -310,7 +310,7 @@ def aufraeumen(erzwingen=False):
 
 def dateien_aufraeumen(state, jetzt, erzwingen=False):
     """Entfernt die Dateien abgelaufener Angebote aus queue/ (Bild/Video werden danach nicht mehr
-    gebraucht). Nur Einträge, deren Aufräumzeit (Samstag 22 Uhr) erreicht ist und die auf Instagram
+    gebraucht). Nur Einträge, deren Aufräumzeit (22 Uhr am letzten Angebotstag) erreicht ist und die auf Instagram
     gelöscht, abgelaufen, übersprungen oder nie veröffentlicht wurden. Veröffentlichte, deren Löschen
     noch aussteht, bleiben liegen. Der Eintrag in state/published.json bleibt als Protokoll erhalten."""
     heute = jetzt.date()
@@ -397,11 +397,11 @@ def run(nur_id=None):
                 print(f"{item_id}: übersprungen, Zeitpunkt lag mehr als 6 h zurück")
                 continue
         # Regel des Inhabers (auch beim manuellen Veröffentlichen): keine Angebots-Story nach
-        # Freitag 20 Uhr (geplante Zeit), kein Angebot mehr, sobald das Aufräumen am Samstag
-        # 22 Uhr erreicht ist (tatsächliche Zeit, auch bei verspäteten Läufen).
+        # 20 Uhr am Vortag des letzten Angebotstags (geplante Zeit), kein Angebot mehr, sobald das
+        # Aufräumen um 22 Uhr am letzten Angebotstag erreicht ist (tatsächliche Zeit, auch bei verspäteten Läufen).
         sperre = zu_spaet_fuer_angebot(item)
         if not sperre and item.get("angebot_bis") and jetzt >= aufraeum_zeit(item["angebot_bis"]):
-            sperre = "Angebot nach dem Aufräumen am Samstag 22 Uhr"
+            sperre = "Angebot nach dem Aufräumen (22 Uhr am letzten Angebotstag)"
         if sperre:
             state[item_id] = {"status": "übersprungen", "grund": sperre,
                               "am": jetzt.isoformat(timespec="seconds")}
