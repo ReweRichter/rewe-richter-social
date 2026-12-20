@@ -2737,5 +2737,37 @@
     "media_id": "18108021173366333",
     "link": "https://www.instagram.com/stories/rewerichter/4055638015963111450",
     "am": "2026-12-19T14:13:25+00:00"
+  },
+  "2026-12-20-1600-carousel-vorschau-fest": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "18006960111040805",
+    "link": "https://www.instagram.com/p/DhLQFnDmpAB/",
+    "am": "2026-12-20T15:40:22+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-20-1601-story-rinderbraten": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18123337375813155",
+    "link": "https://www.instagram.com/stories/rewerichter/4056406818708656875",
+    "am": "2026-12-20T15:40:22+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-20-1602-story-jever": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18089358524341008",
+    "link": "https://www.instagram.com/stories/rewerichter/4056406985113491941",
+    "am": "2026-12-20T15:40:22+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-20-1603-story-coca-cola": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18170048287496098",
+    "link": "https://www.instagram.com/stories/rewerichter/4056407141024172675",
+    "am": "2026-12-20T15:40:22+00:00",
+    "angebot_bis": "2026-12-24"
   }
 }
