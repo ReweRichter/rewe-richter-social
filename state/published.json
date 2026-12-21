@@ -2800,5 +2800,58 @@
     "media_id": "18121032428030247",
     "link": "https://www.instagram.com/stories/rewerichter/4056896095669277670",
     "am": "2026-12-21T07:54:53+00:00"
+  },
+  "2026-12-21-1000-carousel-festessen": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-21T17:24:50+00:00"
+  },
+  "2026-12-21-1700-story-bonus-intro": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17994946325872052",
+    "link": "https://www.instagram.com/stories/rewerichter/4057182738943789773",
+    "am": "2026-12-21T17:24:50+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-21-1701-story-bonus-advent": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18138049414744273",
+    "link": "https://www.instagram.com/stories/rewerichter/4057182910448905430",
+    "am": "2026-12-21T17:24:50+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-21-1702-story-b-jack-daniels": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18035467406879753",
+    "link": "https://www.instagram.com/stories/rewerichter/4057183075259906480",
+    "am": "2026-12-21T17:24:50+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-21-1703-story-b-melitta": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17923678749496138",
+    "link": "https://www.instagram.com/stories/rewerichter/4057183232110055337",
+    "am": "2026-12-21T17:24:50+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-21-1704-story-b-melitta-bella-crema": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18475191481139105",
+    "link": "https://www.instagram.com/stories/rewerichter/4057183383323410223",
+    "am": "2026-12-21T17:24:50+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-21-1705-story-b-meistertorte": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17922197268264428",
+    "link": "https://www.instagram.com/stories/rewerichter/4057183455439933302",
+    "am": "2026-12-21T17:24:50+00:00",
+    "angebot_bis": "2026-12-24"
   }
 }
