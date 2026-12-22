@@ -2853,5 +2853,36 @@
     "link": "https://www.instagram.com/stories/rewerichter/4057183455439933302",
     "am": "2026-12-21T17:24:50+00:00",
     "angebot_bis": "2026-12-24"
+  },
+  "2026-12-22-1000-carousel-frische": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "18125737418105389",
+    "link": "https://www.instagram.com/p/DhP_tiLjT6z/",
+    "am": "2026-12-22T11:53:38+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-22-1200-story-heiligabend": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18110048357201014",
+    "link": "https://www.instagram.com/stories/rewerichter/4057742169229619951",
+    "am": "2026-12-22T11:53:38+00:00"
+  },
+  "2026-12-22-1201-story-orangen": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18089126147708973",
+    "link": "https://www.instagram.com/stories/rewerichter/4057742325257670968",
+    "am": "2026-12-22T11:53:38+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-22-1202-story-bio-kartoffeln": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18663073099011920",
+    "link": "https://www.instagram.com/stories/rewerichter/4057742480514028285",
+    "am": "2026-12-22T11:53:38+00:00",
+    "angebot_bis": "2026-12-24"
   }
 }
