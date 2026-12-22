@@ -2884,5 +2884,28 @@
     "link": "https://www.instagram.com/stories/rewerichter/4057742480514028285",
     "am": "2026-12-22T11:53:38+00:00",
     "angebot_bis": "2026-12-24"
+  },
+  "2026-12-22-1600-carousel-rezept-entenbraten": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "17971733058236635",
+    "link": "https://www.instagram.com/p/DhQs-QbDbBN/",
+    "am": "2026-12-22T18:31:17+00:00"
+  },
+  "2026-12-22-1700-story-theke-wurst": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17868669267692246",
+    "link": "https://www.instagram.com/stories/rewerichter/4057941141600611543",
+    "am": "2026-12-22T18:31:17+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-22-1701-story-bonus-geschenkkarten": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18031388465928578",
+    "link": "https://www.instagram.com/stories/rewerichter/4057941215707192128",
+    "am": "2026-12-22T18:31:17+00:00",
+    "angebot_bis": "2026-12-24"
   }
 }
