@@ -2915,5 +2915,44 @@
     "link": "https://www.instagram.com/p/DhSdqtmiZRw/",
     "am": "2026-12-23T10:54:07+00:00",
     "angebot_bis": "2026-12-24"
+  },
+  "2026-12-23-1200-story-heiligabend": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-23T17:40:33+00:00"
+  },
+  "2026-12-23-1201-story-b-freixenet": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-23T17:40:33+00:00"
+  },
+  "2026-12-23-1202-story-jever": {
+    "status": "übersprungen",
+    "grund": "zu spät (Ausfall?)",
+    "am": "2026-12-23T17:40:33+00:00"
+  },
+  "2026-12-23-1700-story-b-milka": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18253077475314196",
+    "link": "https://www.instagram.com/stories/rewerichter/4058640191753594492",
+    "am": "2026-12-23T17:40:33+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-23-1701-story-knoppers": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18349246645275274",
+    "link": "https://www.instagram.com/stories/rewerichter/4058640363518751566",
+    "am": "2026-12-23T17:40:33+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-23-1702-story-b-ritter-sport": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18134901547860158",
+    "link": "https://www.instagram.com/stories/rewerichter/4058640535669747175",
+    "am": "2026-12-23T17:40:33+00:00",
+    "angebot_bis": "2026-12-24"
   }
 }
