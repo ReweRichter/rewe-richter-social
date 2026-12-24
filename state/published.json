@@ -2954,5 +2954,34 @@
     "link": "https://www.instagram.com/stories/rewerichter/4058640535669747175",
     "am": "2026-12-23T17:40:33+00:00",
     "angebot_bis": "2026-12-24"
+  },
+  "2026-12-24-0700-story-heute-bis-14": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18135781888865866",
+    "link": "https://www.instagram.com/stories/rewerichter/4059109698174821207",
+    "am": "2026-12-24T09:13:23+00:00"
+  },
+  "2026-12-24-0705-carousel-letzte-chance": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "17928832152446034",
+    "link": "https://www.instagram.com/p/DhU2x-HjDNS/",
+    "am": "2026-12-24T09:13:23+00:00",
+    "angebot_bis": "2026-12-24"
+  },
+  "2026-12-24-1010-reel-weihnachten": {
+    "status": "veröffentlicht",
+    "typ": "reel",
+    "media_id": "18086295806742166",
+    "link": "https://www.instagram.com/reel/DhU2ztZhXi8/",
+    "am": "2026-12-24T09:13:23+00:00"
+  },
+  "2026-12-24-1011-story-weihnachten": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17880545946587073",
+    "link": "https://www.instagram.com/stories/rewerichter/4059110631784802280",
+    "am": "2026-12-24T09:13:23+00:00"
   }
 }
