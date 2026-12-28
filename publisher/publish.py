@@ -41,6 +41,7 @@ QUEUE = ROOT / "queue"
 STATE = ROOT / "state" / "published.json"
 MAX_VERSPAETUNG = dt.timedelta(hours=6)   # ältere Einträge werden übersprungen, nicht nachgeholt
 MAX_VERSUCHE = 3
+VERSUCH_ABSTAND = dt.timedelta(minutes=30)  # nach einem Fehler erst später erneut (der Dauerlauf schaut alle 5 min)
 class _MitteleuropaeischeZeit(dt.tzinfo):
     """Ersatz, wenn die Zeitzonen-Datenbank fehlt (Windows ohne tzdata): MEZ/MESZ nach EU-Regel,
     Sommerzeit vom letzten Sonntag im März bis zum letzten Sonntag im Oktober (je 1 Uhr UTC)."""
@@ -280,6 +281,9 @@ def aufraeumen(erzwingen=False):
             faellig = faellig or dt.date.fromisoformat(eintrag["angebot_bis"]) <= heute
         if not faellig or eintrag.get("loeschversuche", 0) >= MAX_VERSUCHE:
             continue
+        letzter = eintrag.get("loeschversuch_am")
+        if letzter and not erzwingen and jetzt - dt.datetime.fromisoformat(letzter) < VERSUCH_ABSTAND:
+            continue
         veroeffentlicht = dt.datetime.fromisoformat(eintrag["am"])
         if eintrag.get("typ") == "story" and jetzt - veroeffentlicht >= STORY_LEBENSDAUER:
             eintrag.update(status="abgelaufen", abgelaufen_am=(veroeffentlicht + STORY_LEBENSDAUER).isoformat(timespec="seconds"))
@@ -301,6 +305,7 @@ def aufraeumen(erzwingen=False):
             else:
                 fehler = True
                 eintrag["loeschfehler"] = str(e)
+                eintrag["loeschversuch_am"] = jetzt.isoformat(timespec="seconds")
                 eintrag["loeschversuche"] = eintrag.get("loeschversuche", 0) + 1
                 print(f"{item_id}: Löschen FEHLGESCHLAGEN: {e}")
         speichere_state(state)
@@ -409,6 +414,8 @@ def run(nur_id=None):
             speichere_state(state)
             continue
         if eintrag.get("versuche", 0) >= MAX_VERSUCHE:
+            continue
+        if not nur_id and eintrag.get("status") == "fehler" and jetzt - dt.datetime.fromisoformat(eintrag["am"]) < VERSUCH_ABSTAND:
             continue
         try:
             media_id, link = veroeffentliche(item_id, item)

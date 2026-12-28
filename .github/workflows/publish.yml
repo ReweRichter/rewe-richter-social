@@ -2,13 +2,18 @@ name: Instagram veröffentlichen
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # alle 15 Minuten nach fälligen Einträgen schauen
+    # GitHub startet das nur unregelmäßig. Deshalb bleibt ein Lauf rund 5,5 h aktiv und schaut selbst
+    # alle 5 Minuten nach (publisher/dauerlauf.py). Der nächste Start wartet, bis der laufende fertig ist.
+    - cron: "*/15 * * * *"
+  push:   # nach dem Einplanen oder nach Änderungen am Skript gleich einen Lauf starten
+    branches: [main]
+    paths: ["queue/**", "publisher/**", ".github/workflows/publish.yml"]
   workflow_dispatch:
     inputs:
       modus:
-        description: "check = Verbindung prüfen, run = fällige Einträge veröffentlichen, standort = Standort-ID testen (postet nichts), aufraeumen = abgelaufene Angebote sofort löschen"
+        description: "dauerlauf = wie der Zeitplan, check = Verbindung prüfen, run = fällige Einträge veröffentlichen, standort = Standort-ID testen (postet nichts), aufraeumen = abgelaufene Angebote sofort löschen"
         type: choice
-        options: [check, run, standort, aufraeumen]
+        options: [check, dauerlauf, run, standort, aufraeumen]
         default: check
       eintrag:
         description: "run: queue-Eintrag sofort veröffentlichen / standort: zu testende Seiten-ID"
@@ -19,37 +24,49 @@ permissions:
   contents: write
 
 concurrency:
-  group: instagram-publish
+  # Tests posten nichts und müssen nicht auf den Dauerlauf warten; alles andere läuft nie gleichzeitig
+  group: ${{ contains(fromJSON('["check", "standort"]'), github.event.inputs.modus) && 'instagram-test' || 'instagram-publish' }}
   cancel-in-progress: false
 
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 358
     env:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: "17841477985512833"
       MEDIA_BASE_URL: "https://rewerichter.github.io/rewe-richter-social"
       IG_LOCATION_ID: ${{ vars.IG_LOCATION_ID }}   # Repository-Variable, leer = keine Ortsmarkierung
-      MODUS: ${{ github.event.inputs.modus || 'run' }}
+      MODUS: ${{ github.event.inputs.modus || 'dauerlauf' }}
       EINTRAG: ${{ github.event.inputs.eintrag || '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # immer der neueste Stand: ein wartender Lauf hätte sonst einen veralteten Status
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Git-Absender
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Dauerlauf
+        if: env.MODUS == 'dauerlauf'
+        run: python -u publisher/dauerlauf.py
+
       - name: Veröffentlichen
+        if: env.MODUS != 'dauerlauf'
         run: python publisher/publish.py "$MODUS" $EINTRAG
 
       - name: Status speichern
         if: always() && (env.MODUS == 'run' || env.MODUS == 'aufraeumen')
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A state queue
           if ! git diff --cached --quiet; then
             git commit -m "Status: Veröffentlichungen aktualisiert, abgelaufene Angebote aufgeräumt"
+            git pull -q --rebase origin main
             git push
           fi
