@@ -25,7 +25,7 @@ permissions:
 
 concurrency:
   # Tests posten nichts und müssen nicht auf den Dauerlauf warten; alles andere läuft nie gleichzeitig
-  group: ${{ contains(fromJSON('["check", "standort"]'), github.event.inputs.modus) && 'instagram-test' || 'instagram-publish' }}
+  group: ${{ contains(fromJSON('["check", "standort"]'), github.event.inputs.modus) && 'instagram-test' || 'instagram-publish-2' }}
   cancel-in-progress: false
 
 jobs:
@@ -37,6 +37,7 @@ jobs:
       IG_USER_ID: "17841477985512833"
       MEDIA_BASE_URL: "https://rewerichter.github.io/rewe-richter-social"
       IG_LOCATION_ID: ${{ vars.IG_LOCATION_ID }}   # Repository-Variable, leer = keine Ortsmarkierung
+      VERSAND_GRUPPE: "2"   # muss zur concurrency-Gruppe oben und zu GRUPPE in publisher/publish.py passen
       MODUS: ${{ github.event.inputs.modus || 'dauerlauf' }}
       EINTRAG: ${{ github.event.inputs.eintrag || '' }}
     steps:

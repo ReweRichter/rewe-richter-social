@@ -58,6 +58,10 @@ def hochladen():
 
 
 def main():
+    from publish import GRUPPE
+    if os.environ.get("VERSAND_GRUPPE") != GRUPPE:
+        print("Lauf aus einer alten Warteschlange, wird beendet.")
+        return 0
     ende = time.monotonic() + LAUFZEIT
     fehler, runde, gesichert = False, 0, True
     while True:

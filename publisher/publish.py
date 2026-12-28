@@ -41,6 +41,9 @@ QUEUE = ROOT / "queue"
 STATE = ROOT / "state" / "published.json"
 MAX_VERSPAETUNG = dt.timedelta(hours=6)   # ältere Einträge werden übersprungen, nicht nachgeholt
 MAX_VERSUCHE = 3
+# Nur Läufe aus der aktuellen Warteschlange (publish.yml) dürfen posten oder löschen. Ein hängen gebliebener
+# Lauf mit altem Workflow, der später aufwacht, tut dadurch nichts (sonst doppelte Beiträge).
+GRUPPE = "2"
 VERSUCH_ABSTAND = dt.timedelta(minutes=30)  # nach einem Fehler erst später erneut (der Dauerlauf schaut alle 5 min)
 class _MitteleuropaeischeZeit(dt.tzinfo):
     """Ersatz, wenn die Zeitzonen-Datenbank fehlt (Windows ohne tzdata): MEZ/MESZ nach EU-Regel,
@@ -444,6 +447,9 @@ def main():
         return 0
     if modus == "standort":
         return standort_test(sys.argv[2])
+    if modus in ("run", "aufraeumen") and os.environ.get("VERSAND_GRUPPE") != GRUPPE:
+        print("Lauf aus einer alten Warteschlange: es wird nichts veröffentlicht oder gelöscht.")
+        return 0
     if modus == "run":
         rc = run(sys.argv[2] if len(sys.argv) > 2 else None)
         return max(rc, aufraeumen())
