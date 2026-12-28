@@ -41,10 +41,20 @@ jobs:
       EINTRAG: ${{ github.event.inputs.eintrag || '' }}
     steps:
       - uses: actions/checkout@v4
+        id: laden
+        timeout-minutes: 4   # hängt das Laden, abbrechen und unten noch einmal versuchen
+        continue-on-error: true
         with:
           ref: main   # immer der neueste Stand: ein wartender Lauf hätte sonst einen veralteten Status
 
+      - uses: actions/checkout@v4
+        if: steps.laden.outcome != 'success'
+        timeout-minutes: 8
+        with:
+          ref: main
+
       - uses: actions/setup-python@v5
+        timeout-minutes: 5
         with:
           python-version: "3.12"
 
