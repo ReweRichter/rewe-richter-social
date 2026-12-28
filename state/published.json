@@ -3051,5 +3051,51 @@
     "media_id": "18110896172005246",
     "link": "https://www.instagram.com/stories/rewerichter/4060707156593583303",
     "am": "2026-12-26T14:07:13+00:00"
+  },
+  "2026-12-28-1200-story-feuerwerk-ab-morgen": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17925120372470067",
+    "link": "https://www.instagram.com/stories/rewerichter/4062070772109147899",
+    "am": "2026-12-28T11:16:30+00:00"
+  },
+  "2026-12-28-1205-carousel-jahreswechsel": {
+    "status": "veröffentlicht",
+    "typ": "carousel",
+    "media_id": "18115735289458228",
+    "link": "https://www.instagram.com/p/DhfYRGwD7Dj/",
+    "am": "2026-12-28T11:16:30+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-28-1206-story-mumm": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17905672113681237",
+    "link": "https://www.instagram.com/stories/rewerichter/4062072294196861857",
+    "am": "2026-12-28T11:16:30+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-28-1207-story-becks": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18031486634950073",
+    "link": "https://www.instagram.com/stories/rewerichter/4062072451734917457",
+    "am": "2026-12-28T11:16:30+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-28-1208-story-schweinefilet": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18121094206833038",
+    "link": "https://www.instagram.com/stories/rewerichter/4062072607469412449",
+    "am": "2026-12-28T11:16:30+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-28-1209-story-prospekt-online": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17986685739134671",
+    "link": "https://www.instagram.com/stories/rewerichter/4062072769151495779",
+    "am": "2026-12-28T11:16:30+00:00"
   }
 }
