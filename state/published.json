@@ -3145,5 +3145,28 @@
     "link": "https://www.instagram.com/p/DhhtwtojXNA/",
     "am": "2026-12-29T09:04:42+00:00",
     "angebot_bis": "2027-01-02"
+  },
+  "2026-12-29-1200-story-silvester-oeffnungszeiten": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18119531327610423",
+    "link": "https://www.instagram.com/stories/rewerichter/4062819332555495117",
+    "am": "2026-12-29T12:03:45+00:00"
+  },
+  "2026-12-29-1201-story-img-feuerwerk": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "17967093990266780",
+    "link": "https://www.instagram.com/stories/rewerichter/4062819503548922958",
+    "am": "2026-12-29T12:03:45+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-29-1202-story-bonus-feuerwerk": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18218550061375243",
+    "link": "https://www.instagram.com/stories/rewerichter/4062819661288261170",
+    "am": "2026-12-29T12:03:45+00:00",
+    "angebot_bis": "2027-01-02"
   }
 }
