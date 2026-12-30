@@ -3199,5 +3199,28 @@
     "link": "https://www.instagram.com/p/DhkSXlmDRdt/",
     "am": "2026-12-30T09:01:45+00:00",
     "angebot_bis": "2027-01-02"
+  },
+  "2026-12-30-1200-story-morgen-bis-18": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18117071822182496",
+    "link": "https://www.instagram.com/stories/rewerichter/4063514126503973705",
+    "am": "2026-12-30T11:04:12+00:00"
+  },
+  "2026-12-30-1201-story-mumm": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18382976302209285",
+    "link": "https://www.instagram.com/stories/rewerichter/4063514284914490662",
+    "am": "2026-12-30T11:04:12+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-30-1202-story-bonus-feuerwerk": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18039955271672592",
+    "link": "https://www.instagram.com/stories/rewerichter/4063514370167847196",
+    "am": "2026-12-30T11:04:12+00:00",
+    "angebot_bis": "2027-01-02"
   }
 }
