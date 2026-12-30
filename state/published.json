@@ -3222,5 +3222,29 @@
     "link": "https://www.instagram.com/stories/rewerichter/4063514370167847196",
     "am": "2026-12-30T11:04:12+00:00",
     "angebot_bis": "2027-01-02"
+  },
+  "2026-12-30-1700-story-lorenz": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18133481093513250",
+    "link": "https://www.instagram.com/stories/rewerichter/4063665343729494629",
+    "am": "2026-12-30T16:04:38+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-30-1701-story-b-chio": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18120632117275599",
+    "link": "https://www.instagram.com/stories/rewerichter/4063665404823567770",
+    "am": "2026-12-30T16:04:38+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2026-12-30-1702-story-b-haribo": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18088674122743739",
+    "link": "https://www.instagram.com/stories/rewerichter/4063665466832128180",
+    "am": "2026-12-30T16:04:38+00:00",
+    "angebot_bis": "2027-01-02"
   }
 }
