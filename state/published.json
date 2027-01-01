@@ -3304,5 +3304,21 @@
     "media_id": "18126074323989184",
     "link": "https://www.instagram.com/p/DhqFCG4DN-3/",
     "am": "2027-01-01T15:02:32+00:00"
+  },
+  "2027-01-01-1700-story-orangen": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18024544247972345",
+    "link": "https://www.instagram.com/stories/rewerichter/4065114110001281529",
+    "am": "2027-01-01T16:03:05+00:00",
+    "angebot_bis": "2027-01-02"
+  },
+  "2027-01-01-1701-story-b-nutella": {
+    "status": "veröffentlicht",
+    "typ": "story",
+    "media_id": "18253558030313230",
+    "link": "https://www.instagram.com/stories/rewerichter/4065114170248341597",
+    "am": "2027-01-01T16:03:05+00:00",
+    "angebot_bis": "2027-01-02"
   }
 }
